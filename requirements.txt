@@ -1,0 +1,23 @@
+# Veri bilimi
+numpy
+pandas
+matplotlib
+seaborn
+jupyter
+
+# Derin öğrenme
+tensorflow
+
+# Backend
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pydantic-settings
+python-multipart
+pyjwt
+passlib[bcrypt]
+
+# Test
+pytest
+httpx
