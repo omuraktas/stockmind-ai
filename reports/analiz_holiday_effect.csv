@@ -1,0 +1,4 @@
+day_type,avg_store_day_sales,store_days,lift_vs_normal
+event,14505.308,2708,0.1554786
+holiday,14530.705,4422,0.1575017
+normal,12553.506,77278,0.0

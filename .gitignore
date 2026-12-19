@@ -12,6 +12,7 @@ venv/
 # Veri ve modeller (büyük dosyalar repoya girmez)
 data/raw/**/*.csv
 data/processed/**/*.csv
+data/processed/*.parquet
 models/*
 !models/.gitkeep
 
